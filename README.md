@@ -1,6 +1,6 @@
 # 🌿 Herb-LEGA
 
-### Local Feature Enhancement and Generative Feature Alignment for Fine-Grained Herbal Image-Text Retrieval
+### Local Feature Enhancement and Generative Alignment for Fine-Grained Chinese Herbal Medicine Image–Text Retrieval
 
 `163 herbal categories · 20,000 images · 60,000 image-text pairs · 2 CLIP backbones`
 
@@ -206,11 +206,11 @@ python test.py \
 <a id="citation"></a>
 ## 📝 Citation
 
-If this code or dataset supports your research, please cite:
+If you use Herb-LEGA or Herb163CMR in your research, please refer to the following manuscript:
 
-> *Herb163CMR: LLMs-Assisted Multi-Granularity Morphological Description for Fine-Grained Chinese Herbal Medicine Image–Text Retrieval.*
+> *Local Feature Enhancement and Generative Alignment for Fine-Grained Chinese Herbal Medicine Image–Text Retrieval*
 
-The manuscript is currently under review. A public paper link and citation information will be added when available.
+A complete BibTeX entry and a link to the paper will be provided upon publication.
 
 ## 🙏 Acknowledgements
 
