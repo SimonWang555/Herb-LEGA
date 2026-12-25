@@ -4,7 +4,7 @@
 
 `163 herbal categories · 20,000 images · 60,000 image-text pairs · 2 CLIP backbones`
 
-[Overview](#overview) • [Framework](#framework) • [Results](#results) • [Getting Started](#getting-started) • [Downloads](#downloads) • [Training](#training) • [Evaluation](#evaluation) • [Citation](#citation)
+[Overview](#overview) • [Framework](#framework) • [Results](#results) • [Expert Verification](#expert-verification) • [Getting Started](#getting-started) • [Downloads](#downloads) • [Training](#training) • [Evaluation](#evaluation) • [Citation](#citation)
 
 
 This repository provides the official implementation of **Herb-LEGA**, a CLIP-based dual-encoder framework for fine-grained Chinese herbal medicine image-text retrieval on **Herb163CMR**.
@@ -51,6 +51,19 @@ Image-to-text and text-to-image retrieval results on Herb163CMR with CLIP ViT-B/
 | Herb-LEGA | ViT-L/14 | 24.56 | 56.20 | 71.83 | 18.25 | 44.49 | 57.31 | 45.44 |
 
 mR is the arithmetic mean of the six bidirectional recall scores. The best checkpoint is selected by validation mR.
+
+<a id="expert-verification"></a>
+## 🔍 Expert Verification of Image–Text Pairs
+
+Compare the description with the corresponding image and check exactly one box.
+
+| Field | Sample verification form |
+| --- | --- |
+| **Image** | [Insert the image here] |
+| **Description** | [Insert one description for this image] |
+| **Decision** | ☐ Retain　 ☐ Revise　 ☐ Regenerate |
+
+Retain the description as written if the image supports it. Choose Revise if a local edit corrects the error. Choose Regenerate if the description needs to be rewritten.
 
 ## 📁 Repository Structure
 
